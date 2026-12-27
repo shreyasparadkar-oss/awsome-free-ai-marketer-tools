@@ -45,6 +45,7 @@ A carefully curated directory of the absolute best free AI tools for digital mar
 
 ## Social Media Management
 * **[ManyChat](https://manychat.com/)** - Automates Instagram and Facebook comment replies to drive leads straight to your DMs. (Free tier available)
+* **[Sofia](https://www.sofia-post.com/en)** - Draft captions from photos and schedule posts in WhatsApp. (Free tier: 4 posts per network each month)
 * **[Headline Analyzer (CoSchedule)](https://coschedule.com/headline-analyzer)** - Analyzes headlines and provides suggestions to improve their effectiveness. (Free tool)
   
 ## ✍️ More Content & Writing
